@@ -818,6 +818,43 @@
 [data-variant="a"] .va-proj-third .va-proj-body { flex: 1; padding: 28px; }
 [data-variant="a"] .va-proj-third .va-proj-links { margin-top: auto; }
 
+/* Proyectos privados: sin imagen ni enlaces, solo a grandes rasgos */
+[data-variant="a"] .va-private { margin-top: 96px; }
+[data-variant="a"] .va-private-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+[data-variant="a"] .va-private-item {
+    padding: 26px;
+    background: rgba(15, 23, 42, 0.35);
+    border: 1px dashed var(--border-strong);
+    border-radius: 16px;
+    display: flex; flex-direction: column; gap: 10px;
+}
+[data-variant="a"] .va-private-kind {
+    display: flex; align-items: center; gap: 8px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+}
+[data-variant="a"] .va-private-kind svg { width: 12px; height: 12px; flex: none; color: var(--secondary); }
+[data-variant="a"] .va-private-item h4 {
+    font-family: var(--display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-bright);
+    letter-spacing: -0.01em;
+}
+[data-variant="a"] .va-private-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-main);
+    flex: 1;
+}
+
 /* Project groups (projects.html) */
 [data-variant="a"] .va-proj-jump {
     display: flex; flex-wrap: wrap; gap: 10px;
@@ -1046,6 +1083,7 @@
     }
     [data-variant="a"] .va-proj-flip .va-proj-media { order: 0; }
     [data-variant="a"] .va-proj-flip .va-proj-badge { left: 18px; right: auto; }
+    [data-variant="a"] .va-private-grid { grid-template-columns: repeat(2, 1fr); }
     [data-variant="a"] .va-proj-half,
     [data-variant="a"] .va-proj-third {
         grid-column: span 12;
@@ -1094,6 +1132,8 @@
     [data-variant="a"] .va-hero-play,
     [data-variant="a"] .va-hero-play:focus-visible { border-radius: 16px; }
     [data-variant="a"] .va-skills { grid-template-columns: 1fr; }
+    [data-variant="a"] .va-private-grid { grid-template-columns: 1fr; }
+    [data-variant="a"] .va-private { margin-top: 72px; }
     [data-variant="a"] .va-method-item { padding: 28px 24px; }
     [data-variant="a"] .va-interests .va-container { flex-direction: column; gap: 12px; }
     [data-variant="a"] .va-section { padding: 90px 0; }

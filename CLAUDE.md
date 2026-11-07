@@ -28,8 +28,8 @@ There are no tests or linters configured.
 
 Static portfolio with these source files:
 
-- **`index.html`** — Home page; sections: hero, conocimientos, cómo trabajo, juegos, proyectos, trayectoria, intereses, contacto
-- **`projects.html`** — All projects, grouped as juegos, apps & sitios and herramientas
+- **`index.html`** — Home page; sections: hero, conocimientos, cómo trabajo, juegos, proyectos (published + a private block), trayectoria, intereses, contacto
+- **`projects.html`** — All projects, grouped as juegos, apps & sitios, herramientas and privados (private projects: no links, brief description only)
 - **`styles.css`** → compiled to `styles.min.css` — Design system uses CSS custom properties (defined in `:root`). Dark glassmorphism theme with slate palette; 
 - **`scripts.js`** → compiled to `scripts.min.js` — Smooth scroll + Intersection Observer for scroll-triggered fade-up animations
 
