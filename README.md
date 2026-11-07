@@ -14,6 +14,7 @@ Sitio estático en HTML, CSS y JavaScript sin frameworks, publicado con GitHub P
 ## Desarrollo
 
 ```bash
+pnpm install --frozen-lockfile # una vez: instala terser y clean-css
 bash minifica.sh               # regenera styles.min.css y scripts.min.js
 python3 -m http.server 8000    # vista previa en http://localhost:8000
 ```

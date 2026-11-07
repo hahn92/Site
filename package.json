@@ -2,6 +2,7 @@
   "name": "My Portfolio",
   "version": "1.0.0",
   "description": "Personal portfolio website",
+  "packageManager": "pnpm@11.21.0",
   "scripts": {
     "minify:js": "terser scripts.js -o scripts.min.js --compress --mangle",
     "minify:css": "cleancss -o styles.min.css styles.css"

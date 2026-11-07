@@ -9,12 +9,15 @@ Personal portfolio website for a FullStack developer, built with vanilla HTML, C
 ## Build Commands
 
 ```bash
+# Once: install the minifiers (pnpm only; the lockfile is pnpm-lock.yaml)
+pnpm install --frozen-lockfile
+
 # Minify both CSS and JS (run after any changes to styles.css or scripts.js)
 bash minifica.sh
 
 # Or individually:
-npm run minify:css   # Outputs styles.min.css
-npm run minify:js    # Outputs scripts.min.js
+pnpm run minify:css   # Outputs styles.min.css
+pnpm run minify:js    # Outputs scripts.min.js
 ```
 
 There are no tests or linters configured.
