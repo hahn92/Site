@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos · Holman Hernandez</title>
-    <meta name="description" content="Apps, juegos y herramientas web de Holman Hernandez: BoxApp, Mazing Tower Defense, ChronoRunner, Crystal Caves, Plataformer, FormatConverter y más.">
+    <meta name="description" content="Juegos, apps y herramientas web de Holman Hernandez: ChronoRunner, Plataformer, Crystal Caves, Mazing Tower Defense, BoxApp, FormatConverter y más.">
     <link rel="canonical" href="https://site.hahndev.com/projects.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_CO">
     <meta property="og:url" content="https://site.hahndev.com/projects.html">
     <meta property="og:title" content="Proyectos · Holman Hernandez">
-    <meta property="og:description" content="Apps, juegos y herramientas web publicados que puedes probar ahora mismo.">
+    <meta property="og:description" content="Juegos, apps y herramientas web publicados que puedes probar ahora mismo.">
     <meta property="og:image" content="https://site.hahndev.com/images/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -95,25 +95,136 @@
                         <div class="va-section-num">Proyectos · 12 publicados</div>
                         <h2 class="va-section-title">Todos los proyectos</h2>
                     </div>
-                    <div class="va-section-note">Apps, juegos y herramientas publicados que puedes probar ahora mismo.</div>
+                    <div class="va-section-note">Juegos, apps y herramientas publicados que puedes probar ahora mismo.</div>
                 </div>
 
                 <nav class="va-proj-jump" aria-label="Categorías de proyectos">
-                    <a href="#apps">Apps &amp; sitios <span>3</span></a>
                     <a href="#juegos">Juegos <span>5</span></a>
+                    <a href="#apps">Apps &amp; sitios <span>3</span></a>
                     <a href="#herramientas">Herramientas <span>4</span></a>
                 </nav>
 
+                <!-- ===== Juegos ===== -->
+                <div id="juegos" class="va-proj-group va-games">
+                    <h3 class="va-proj-group-title"><span>01</span> Juegos <em>· en el navegador, sin instalar nada</em></h3>
+                    <div class="va-projects">
+
+                        <!-- ChronoRunner — Featured -->
+                        <article class="va-proj va-proj-featured">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge live">Jugable</span>
+                                <img src="images/chronorunner.webp" alt="Partida de ChronoRunner: el corredor en un camino medieval con filas de monedas y obstáculos" loading="eager" fetchpriority="high" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>Destacado · 2026</span><span>Endless runner 3D</span></div>
+                                <h3>ChronoRunner — Carrera a través de las eras</h3>
+                                <p>Corre en tres carriles por cinco eras, de un camino medieval a una estación espacial, y cruza un portal del tiempo al pasar de una a otra. Esquiva, salta y deslízate, recoge escudo, imán, turbo y bláster, y gasta las monedas en mejoras permanentes y 13 personajes.</p>
+                                <div class="va-proj-points-label">Bajo el capó</div>
+                                <ul class="va-proj-points">
+                                    <li>Pista y modelos en pools: durante la partida no se crea ni se destruye ninguna malla.</li>
+                                    <li>Música procedural con Web Audio: una pieza por era que suma capas con la dificultad.</li>
+                                    <li>Calidad automática: si no llega a 50 fps, baja la resolución y los efectos paso a paso.</li>
+                                </ul>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Web Audio</span><span>Táctil</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://chronorunner.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                                        Jugar ahora
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Plataformer — Featured -->
+                        <article class="va-proj va-proj-featured va-proj-flip">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge live">Jugable</span>
+                                <img src="images/platformer.webp" class="va-crop-hud" alt="Primer nivel de Plataformer: Pradera Soleada" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>Destacado · 2026</span><span>Plataformas 2D</span></div>
+                                <h3>Plataformer — Aventura multiclima</h3>
+                                <p>12 mundos en los que el clima cambia cómo se juega: sol que quema, viento en contra, hielo, rayos y cuevas a oscuras. Diez poderes que abren zonas secretas, un jefe final, contrarreloj con medallas, modo infinito procedural con tienda y un reto diario igual para todos.</p>
+                                <div class="va-proj-points-label">Bajo el capó</div>
+                                <ul class="va-proj-points">
+                                    <li>Física de colisiones propia sobre una rejilla de tiles, sin motor de físicas.</li>
+                                    <li>Editor de niveles que se comparte por enlace o por código, sin servidor.</li>
+                                    <li>Más de 160 pruebas automáticas y un recorrido de cada mapa con la física del juego: todo lo que se ve se puede alcanzar.</li>
+                                </ul>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>Procedural</span><span>Gamepad</span><span>Táctil</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://platformer.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                                        Jugar ahora
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Crystal Caves -->
+                        <article class="va-proj va-proj-third">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge live">Jugable</span>
+                                <img src="images/crystalcaves.webp" alt="Partida de Crystal Caves: el minero dispara en una galería con cristales y monedas" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Plataformas</span></div>
+                                <h3>Crystal Caves — Aventura minera</h3>
+                                <p>Plataformas en pixel art por los 12 niveles de una mina: recoge todos los cristales para abrir la salida y esquiva limo tóxico, sierras y zappers. Muelles, cintas, chorros de aire y palancas que invierten la gravedad, con llaves, cajas que se rompen a tiros y munición limitada.</p>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>Pixel art</span><span>Gamepad</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://crystalcaves.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mazing — Tower Defense -->
+                        <article class="va-proj va-proj-third">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge live">Jugable</span>
+                                <img src="images/towerdefender.webp" alt="Partida de Mazing: esqueletos saliendo de la bruma hacia las torres y el castillo" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Tower defense 3D</span></div>
+                                <h3>Mazing — Tower Defense 3D</h3>
+                                <p>Resiste 20 oleadas de 12 tipos de enemigos, cada uno con sus resistencias, que avanzan ocultos en una bruma espesa hasta salir a tu laberinto de torres. Descubre inventos (Arquería, Pólvora, Criogenia…) que desbloquean armas nuevas. 4 mapas, 4 dificultades, clima dinámico y modo infinito.</p>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>JavaScript</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Games -->
+                        <article class="va-proj va-proj-third">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge">80 juegos</span>
+                                <img src="images/games.webp" alt="Catálogo de juegos: Snake, Tetris, Pong, Breakout, 2048 y más" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2024</span><span>Clásicos</span></div>
+                                <h3>Games — Catálogo de 80 juegos</h3>
+                                <p>80 juegos clásicos hechos con JavaScript y CSS (Snake, Tetris, Pong, 2048, Space Invaders…) con buscador, filtros por 17 categorías y opción de guardarlos todos para jugar sin conexión.</p>
+                                <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                                    <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
                 <!-- ===== Apps & sitios ===== -->
                 <div id="apps" class="va-proj-group">
-                    <h3 class="va-proj-group-title"><span>01</span> Apps &amp; sitios</h3>
+                    <h3 class="va-proj-group-title"><span>02</span> Apps &amp; sitios</h3>
                     <div class="va-projects">
 
                         <!-- BoxApp — Featured -->
                         <article class="va-proj va-proj-featured">
                             <div class="va-proj-media">
                                 <span class="va-proj-badge live">En vivo</span>
-                                <img src="images/boxapp.webp" alt="Portada de BoxApp: tu coach de boxeo en el bolsillo" loading="eager" fetchpriority="high" width="1280" height="800">
+                                <img src="images/boxapp.webp" alt="Portada de BoxApp: tu coach de boxeo en el bolsillo" loading="lazy" width="1280" height="800">
                             </div>
                             <div class="va-proj-body">
                                 <div class="va-proj-meta">
@@ -170,99 +281,6 @@
                                 <div class="va-proj-links">
                                     <a href="https://thesecurebytenews.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Web →</a>
                                     <a href="https://github.com/hahn92/Ciberseguridad" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-
-                <!-- ===== Juegos ===== -->
-                <div id="juegos" class="va-proj-group">
-                    <h3 class="va-proj-group-title"><span>02</span> Juegos</h3>
-                    <div class="va-projects">
-
-                        <!-- Mazing — Tower Defense (featured) -->
-                        <article class="va-proj va-proj-featured">
-                            <div class="va-proj-media">
-                                <span class="va-proj-badge live">Jugable</span>
-                                <img src="images/towerdefender.webp" alt="Partida de Mazing: esqueletos saliendo de la bruma hacia las torres y el castillo" loading="lazy" width="1280" height="800">
-                            </div>
-                            <div class="va-proj-body">
-                                <div class="va-proj-meta"><span>2026</span><span>Juego 3D</span></div>
-                                <h3>Mazing — Tower Defense 3D</h3>
-                                <p>Resiste 20 oleadas de 12 tipos de enemigos, cada uno con sus resistencias, que avanzan ocultos en una bruma espesa hasta salir a tu laberinto de torres. Descubre inventos (Arquería, Pólvora, Criogenia…) que desbloquean armas nuevas. 4 mapas, 4 dificultades, clima dinámico y modo infinito.</p>
-                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>JavaScript</span></div>
-                                <div class="va-proj-links">
-                                    <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- Plataformer -->
-                        <article class="va-proj va-proj-half">
-                            <div class="va-proj-media">
-                                <span class="va-proj-badge live">Jugable</span>
-                                <img src="images/platformer.webp" alt="Primer nivel de Plataformer: Pradera Soleada" loading="lazy" width="1280" height="800">
-                            </div>
-                            <div class="va-proj-body">
-                                <div class="va-proj-meta"><span>2026</span><span>Plataformas</span></div>
-                                <h3>Plataformer — Aventura multiclima</h3>
-                                <p>12 mundos donde el clima cambia la jugabilidad: sol que quema, viento, hielo, rayos y cuevas a oscuras. Poderes ocultos, personajes desbloqueables, modo infinito procedural, reto diario y editor de niveles que se comparte por URL. Soporta mando y táctil.</p>
-                                <div class="va-proj-tags"><span>Babylon.js</span><span>Procedural</span><span>Gamepad</span></div>
-                                <div class="va-proj-links">
-                                    <a href="https://platformer.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- ChronoRunner -->
-                        <article class="va-proj va-proj-half">
-                            <div class="va-proj-media">
-                                <span class="va-proj-badge live">Jugable</span>
-                                <img src="images/chronorunner.webp" alt="Partida de ChronoRunner: el corredor en un camino medieval con filas de monedas y obstáculos" loading="lazy" width="1280" height="800">
-                            </div>
-                            <div class="va-proj-body">
-                                <div class="va-proj-meta"><span>2026</span><span>Endless runner</span></div>
-                                <h3>ChronoRunner — Carrera a través de las eras</h3>
-                                <p>Endless runner 3D en tres carriles que viaja por 5 eras: Fantasía, Piratas, Urbano Retro, Ciudad Moderna y el Espacio. Esquiva, salta y deslízate, recoge monedas y power-ups (escudo, imán, turbo y bláster) y gástalas en mejoras permanentes y personajes. Controles táctiles en móvil.</p>
-                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Táctil</span></div>
-                                <div class="va-proj-links">
-                                    <a href="https://chronorunner.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- Crystal Caves -->
-                        <article class="va-proj va-proj-half">
-                            <div class="va-proj-media">
-                                <span class="va-proj-badge live">Jugable</span>
-                                <img src="images/crystalcaves.webp" alt="Partida de Crystal Caves: el minero dispara en una galería con cristales y monedas" loading="lazy" width="1280" height="800">
-                            </div>
-                            <div class="va-proj-body">
-                                <div class="va-proj-meta"><span>2026</span><span>Plataformas</span></div>
-                                <h3>Crystal Caves — Aventura minera</h3>
-                                <p>Plataformas en pixel art por los 12 niveles de una mina: recoge todos los cristales para abrir la salida y esquiva limo tóxico, sierras y zappers. Muelles, cintas, chorros de aire y palancas que invierten la gravedad, con llaves, cajas que se rompen a tiros y munición limitada. Soporta mando y táctil.</p>
-                                <div class="va-proj-tags"><span>Babylon.js</span><span>Pixel art</span><span>Gamepad</span></div>
-                                <div class="va-proj-links">
-                                    <a href="https://crystalcaves.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- Games -->
-                        <article class="va-proj va-proj-half">
-                            <div class="va-proj-media">
-                                <span class="va-proj-badge">80 juegos</span>
-                                <img src="images/games.webp" alt="Catálogo de juegos: Snake, Tetris, Pong, Breakout, 2048 y más" loading="lazy" width="1280" height="800">
-                            </div>
-                            <div class="va-proj-body">
-                                <div class="va-proj-meta"><span>2024</span><span>Frontend</span></div>
-                                <h3>Games — Catálogo de 80 juegos</h3>
-                                <p>80 juegos clásicos hechos con JavaScript y CSS (Snake, Tetris, Pong, 2048, Space Invaders…) con buscador, filtros por 17 categorías y opción de guardarlos todos para jugar sin conexión.</p>
-                                <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
-                                <div class="va-proj-links">
-                                    <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                    <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
                                 </div>
                             </div>
                         </article>

@@ -26,9 +26,10 @@ There are no tests or linters configured.
 
 ## Architecture
 
-Single-page portfolio with three source files:
+Static portfolio with these source files:
 
-- **`index.html`** — Complete page structure; all sections live here (hero, tech stack, projects, tratectoria, hobbies, contact)
+- **`index.html`** — Home page; sections: hero, conocimientos, cómo trabajo, juegos, proyectos, trayectoria, intereses, contacto
+- **`projects.html`** — All projects, grouped as juegos, apps & sitios and herramientas
 - **`styles.css`** → compiled to `styles.min.css` — Design system uses CSS custom properties (defined in `:root`). Dark glassmorphism theme with slate palette; 
 - **`scripts.js`** → compiled to `scripts.min.js` — Smooth scroll + Intersection Observer for scroll-triggered fade-up animations
 

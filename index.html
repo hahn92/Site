@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Holman Hernandez · Ingeniero de software</title>
-    <meta name="description" content="Holman Hernandez, ingeniero de software en Bogotá: 10 años en backend, apps móviles, cloud e IA aplicada. Conocimientos, forma de trabajar, proyectos y trayectoria.">
+    <meta name="description" content="Holman Hernandez, ingeniero de software en Bogotá: 10 años en backend, apps móviles, cloud e IA aplicada. Conocimientos, forma de trabajar, juegos para el navegador, proyectos y trayectoria.">
     <meta name="author" content="Holman Hernandez">
     <link rel="canonical" href="https://site.hahndev.com/">
     <meta name="theme-color" content="#030712">
@@ -58,6 +58,7 @@
             </a>
             <div class="va-nav-links" id="va-nav-links">
                 <a href="#a-metodo">Cómo trabajo</a>
+                <a href="#a-juegos">Juegos</a>
                 <a href="#a-proyectos">Proyectos</a>
                 <a href="#a-experiencia">Trayectoria</a>
                 <a href="#a-contacto">Contacto</a>
@@ -78,6 +79,7 @@
         <button type="button" class="va-dot active" data-target="inicio" data-label="Inicio" aria-label="Ir a inicio"></button>
         <button type="button" class="va-dot" data-target="conocimientos" data-label="Conocimientos" aria-label="Ir a conocimientos"></button>
         <button type="button" class="va-dot" data-target="metodo" data-label="Cómo trabajo" aria-label="Ir a cómo trabajo"></button>
+        <button type="button" class="va-dot" data-target="juegos" data-label="Juegos" aria-label="Ir a juegos"></button>
         <button type="button" class="va-dot" data-target="proyectos" data-label="Proyectos" aria-label="Ir a proyectos"></button>
         <button type="button" class="va-dot" data-target="experiencia" data-label="Trayectoria" aria-label="Ir a trayectoria"></button>
         <button type="button" class="va-dot" data-target="contacto" data-label="Contacto" aria-label="Ir a contacto"></button>
@@ -99,6 +101,11 @@
                             </a>
                             <a href="#a-contacto" class="va-btn va-btn-ghost" data-magnetic>Contáctame</a>
                         </div>
+                        <a href="#a-juegos" class="va-hero-play">
+                            <span class="va-hero-play-tag">Juegos</span>
+                            <span>Juega a ChronoRunner y Plataformer</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
                     </div>
 
                     <aside class="va-hero-side">
@@ -168,8 +175,8 @@
                     </article>
                     <article class="va-skill">
                         <h3>Gráficos 3D y juegos</h3>
-                        <p>Juegos jugables en el navegador con WebGL: escenas 3D, partículas, físicas sencillas y controles de teclado, mando y táctil.</p>
-                        <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Canvas</span></div>
+                        <p>Juegos para el navegador con WebGL: un endless runner 3D y plataformas 2D con física de colisiones propia, generación procedural, música con Web Audio y controles de teclado, mando y táctil.</p>
+                        <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Web Audio</span><span>Canvas</span></div>
                     </article>
                 </div>
             </div>
@@ -210,15 +217,134 @@
             </div>
         </section>
 
+        <!-- Juegos -->
+        <section id="a-juegos" class="va-section va-games" data-section="juegos">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <div class="va-section-num">03 — Juegos</div>
+                        <h2 class="va-section-title">Juegos que puedes jugar ya</h2>
+                    </div>
+                    <div class="va-section-note">Se juegan en el navegador, sin instalar nada: teclado, mando o pantalla táctil, según el juego.</div>
+                </div>
+
+                <div class="va-projects">
+                    <!-- ChronoRunner -->
+                    <article class="va-proj va-proj-featured">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge live">Jugable</span>
+                            <img src="images/chronorunner.webp" alt="Partida de ChronoRunner: el corredor en un camino medieval con filas de monedas y obstáculos" loading="eager" fetchpriority="high" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>Destacado · 2026</span><span>Endless runner 3D</span></div>
+                            <h3>ChronoRunner — Carrera a través de las eras</h3>
+                            <p>Corre en tres carriles por cinco eras, de un camino medieval a una estación espacial, y cruza un portal del tiempo al pasar de una a otra. Esquiva, salta y deslízate, recoge escudo, imán, turbo y bláster, y gasta las monedas en mejoras permanentes y 13 personajes.</p>
+                            <div class="va-proj-points-label">Bajo el capó</div>
+                            <ul class="va-proj-points">
+                                <li>Pista y modelos en pools: durante la partida no se crea ni se destruye ninguna malla.</li>
+                                <li>Música procedural con Web Audio: una pieza por era que suma capas con la dificultad.</li>
+                                <li>Calidad automática: si no llega a 50 fps, baja la resolución y los efectos paso a paso.</li>
+                            </ul>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Web Audio</span><span>Táctil</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://chronorunner.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                                    Jugar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Plataformer -->
+                    <article class="va-proj va-proj-featured va-proj-flip">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge live">Jugable</span>
+                            <img src="images/platformer.webp" class="va-crop-hud" alt="Primer nivel de Plataformer: Pradera Soleada" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>Destacado · 2026</span><span>Plataformas 2D</span></div>
+                            <h3>Plataformer — Aventura multiclima</h3>
+                            <p>12 mundos en los que el clima cambia cómo se juega: sol que quema, viento en contra, hielo, rayos y cuevas a oscuras. Diez poderes que abren zonas secretas, un jefe final, contrarreloj con medallas, modo infinito procedural con tienda y un reto diario igual para todos.</p>
+                            <div class="va-proj-points-label">Bajo el capó</div>
+                            <ul class="va-proj-points">
+                                <li>Física de colisiones propia sobre una rejilla de tiles, sin motor de físicas.</li>
+                                <li>Editor de niveles que se comparte por enlace o por código, sin servidor.</li>
+                                <li>Más de 160 pruebas automáticas y un recorrido de cada mapa con la física del juego: todo lo que se ve se puede alcanzar.</li>
+                            </ul>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>Procedural</span><span>Gamepad</span><span>Táctil</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://platformer.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                                    Jugar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Crystal Caves -->
+                    <article class="va-proj va-proj-third">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge live">Jugable</span>
+                            <img src="images/crystalcaves.webp" alt="Partida de Crystal Caves: el minero dispara en una galería con cristales y monedas" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Plataformas</span></div>
+                            <h3>Crystal Caves — Aventura minera</h3>
+                            <p>12 niveles de una mina en pixel art: recoge todos los cristales para abrir la salida, con munición limitada, palancas que invierten la gravedad y zappers que hay que cronometrar.</p>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>Pixel art</span><span>Gamepad</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://crystalcaves.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Mazing -->
+                    <article class="va-proj va-proj-third">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge live">Jugable</span>
+                            <img src="images/towerdefender.webp" alt="Partida de Mazing: esqueletos saliendo de la bruma hacia las torres y el castillo" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Tower defense 3D</span></div>
+                            <h3>Mazing — Tower Defense 3D</h3>
+                            <p>20 oleadas de 12 tipos de enemigos que avanzan ocultos en una bruma espesa hasta tu laberinto de torres. Inventos que desbloquean armas, 4 mapas, clima dinámico y modo infinito.</p>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Estrategia</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Games -->
+                    <article class="va-proj va-proj-third">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge">80 juegos</span>
+                            <img src="images/games.webp" alt="Catálogo de juegos: Snake, Tetris, Pong, Breakout, 2048 y más" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2024</span><span>Clásicos</span></div>
+                            <h3>Games — Catálogo de 80 juegos</h3>
+                            <p>80 clásicos hechos con JavaScript y CSS (Snake, Tetris, Pong, 2048…) con buscador, 17 categorías y opción de guardarlos para jugar sin conexión.</p>
+                            <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
+                                <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <!-- Proyectos -->
         <section id="a-proyectos" class="va-section" data-section="proyectos">
             <div class="va-container">
                 <div class="va-section-head">
                     <div>
-                        <div class="va-section-num">03 — Proyectos</div>
+                        <div class="va-section-num">04 — Proyectos</div>
                         <h2 class="va-section-title">Proyectos destacados</h2>
                     </div>
-                    <div class="va-section-note">Productos publicados que puedes probar ahora mismo.</div>
+                    <div class="va-section-note">Apps y herramientas publicadas que puedes probar ahora mismo.</div>
                 </div>
 
                 <div class="va-projects">
@@ -226,7 +352,7 @@
                     <article class="va-proj va-proj-featured">
                         <div class="va-proj-media">
                             <span class="va-proj-badge live">En vivo</span>
-                            <img src="images/boxapp.webp" alt="Portada de BoxApp: tu coach de boxeo en el bolsillo" loading="eager" fetchpriority="high" width="1280" height="800">
+                            <img src="images/boxapp.webp" alt="Portada de BoxApp: tu coach de boxeo en el bolsillo" loading="lazy" width="1280" height="800">
                         </div>
                         <div class="va-proj-body">
                             <div class="va-proj-meta">
@@ -253,22 +379,6 @@
 
                     <article class="va-proj va-proj-half">
                         <div class="va-proj-media">
-                            <span class="va-proj-badge live">Jugable</span>
-                            <img src="images/towerdefender.webp" alt="Partida de Mazing: esqueletos saliendo de la bruma hacia las torres y el castillo" loading="lazy" width="1280" height="800">
-                        </div>
-                        <div class="va-proj-body">
-                            <div class="va-proj-meta"><span>2026</span><span>Juego 3D</span></div>
-                            <h3>Mazing — Tower Defense 3D</h3>
-                            <p>Resiste 20 oleadas de 12 tipos de enemigos, cada uno con sus resistencias, que avanzan ocultos en una bruma espesa hasta salir a tu laberinto de torres. Descubre inventos (Arquería, Pólvora, Criogenia…) que desbloquean armas nuevas. 4 mapas, 4 dificultades, clima dinámico y modo infinito.</p>
-                            <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>JavaScript</span></div>
-                            <div class="va-proj-links">
-                                <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="va-proj va-proj-half">
-                        <div class="va-proj-media">
                             <span class="va-proj-badge live">En vivo</span>
                             <img src="images/cv.webp" alt="WebCV: genera tu CV desde la exportación de LinkedIn" loading="lazy" width="1280" height="800">
                         </div>
@@ -280,23 +390,6 @@
                             <div class="va-proj-links">
                                 <a href="https://cv.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Web →</a>
                                 <a href="https://github.com/hahn92/curriculum_vitae_react" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="va-proj va-proj-half">
-                        <div class="va-proj-media">
-                            <span class="va-proj-badge">80 juegos</span>
-                            <img src="images/games.webp" alt="Catálogo de juegos: Snake, Tetris, Pong, Breakout, 2048 y más" loading="lazy" width="1280" height="800">
-                        </div>
-                        <div class="va-proj-body">
-                            <div class="va-proj-meta"><span>2024</span><span>Frontend</span></div>
-                            <h3>Games — Catálogo de 80 juegos</h3>
-                            <p>80 juegos clásicos hechos con JavaScript y CSS (Snake, Tetris, Pong, 2048, Space Invaders…) con buscador, filtros por 17 categorías y opción de guardarlos todos para jugar sin conexión.</p>
-                            <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
-                            <div class="va-proj-links">
-                                <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link">Jugar →</a>
-                                <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link">Repo</a>
                             </div>
                         </div>
                     </article>
@@ -333,7 +426,7 @@
             <div class="va-container">
                 <div class="va-section-head">
                     <div>
-                        <div class="va-section-num">04 — Trayectoria</div>
+                        <div class="va-section-num">05 — Trayectoria</div>
                         <h2 class="va-section-title">Trayectoria</h2>
                     </div>
                     <div class="va-section-note">Diez años entre backend, mobile, cloud e IA. Las empresas, en mi LinkedIn.</div>
@@ -389,14 +482,14 @@
         <section id="a-intereses" class="va-interests" data-section="intereses">
             <div class="va-container">
                 <div class="va-interests-label">Fuera del código</div>
-                <p><strong>Boxeo, fútbol, videojuegos, libros, IA y ciberseguridad.</strong> El boxeo está detrás de BoxApp y de la web del club; los videojuegos, de los juegos de este portfolio.</p>
+                <p><strong>Boxeo, fútbol, videojuegos, libros, IA y ciberseguridad.</strong> El boxeo está detrás de BoxApp y de la web del club; los videojuegos, de ChronoRunner, Plataformer y el resto de juegos de este portfolio.</p>
             </div>
         </section>
 
         <!-- Contacto -->
         <section id="a-contacto" class="va-contact" data-section="contacto">
             <div class="va-container">
-                <div class="va-contact-tag">05 — Contacto</div>
+                <div class="va-contact-tag">06 — Contacto</div>
                 <h2>Hablemos de tu <span>próximo</span> proyecto.</h2>
                 <p class="va-contact-desc">¿Un producto en mente, una oportunidad o una duda técnica? Escríbeme y te respondo en menos de 24 horas.</p>
                 <div class="va-cta-group" style="justify-content: center;">

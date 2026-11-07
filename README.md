@@ -6,8 +6,8 @@ Sitio estático en HTML, CSS y JavaScript sin frameworks, publicado con GitHub P
 
 ## Estructura
 
-- `index.html`: portada, conocimientos, cómo trabajo, proyectos destacados, trayectoria y contacto.
-- `projects.html`: todos los proyectos, agrupados en apps y sitios, juegos y herramientas.
+- `index.html`: portada, conocimientos, cómo trabajo, juegos, proyectos destacados, trayectoria y contacto.
+- `projects.html`: todos los proyectos, agrupados en juegos, apps y sitios, y herramientas.
 - `styles.css` y `scripts.js`: fuentes; el HTML carga `styles.min.css` y `scripts.min.js`.
 - `images/`: capturas de los proyectos en WebP (1280×800) e imagen para compartir (`og.png`).
 
