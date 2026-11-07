@@ -955,6 +955,8 @@
         grid-column: span 12;
     }
     [data-variant="a"] .va-dots { display: none; }
+    /* Decorativo (Bogotá ya sale en el hero): deja sitio a los enlaces */
+    [data-variant="a"] .va-status { display: none; }
     [data-variant="a"] .va-skills { grid-template-columns: repeat(2, 1fr); }
     [data-variant="a"] .va-method { grid-template-columns: 1fr; }
     [data-variant="a"] .va-timeline {
@@ -973,15 +975,15 @@
         left: 6px;
     }
 }
-@media (max-width: 640px) {
-    [data-variant="a"] .va-container { padding: 0 20px; }
+/* Menú desplegable: por debajo de 860 px los enlaces ya no caben en una línea */
+@media (max-width: 860px) {
     [data-variant="a"] .va-menu-btn { display: inline-flex; }
     [data-variant="a"] .va-nav-links {
         display: none;
         position: absolute;
         top: 100%; left: 0; right: 0;
         flex-direction: column; align-items: stretch; gap: 0;
-        padding: 8px 20px 16px;
+        padding: 8px 32px 16px;
         background: var(--bg-dark);
         border-bottom: 1px solid var(--border);
         font-size: 14px;
@@ -989,7 +991,10 @@
     [data-variant="a"] .va-nav.open .va-nav-links { display: flex; }
     [data-variant="a"] .va-nav-links a { padding: 14px 4px; border-bottom: 1px solid var(--border); border-radius: 0; }
     [data-variant="a"] .va-nav-links a:last-child { border-bottom: none; }
-    [data-variant="a"] .va-status { display: none; }
+}
+@media (max-width: 640px) {
+    [data-variant="a"] .va-container { padding: 0 20px; }
+    [data-variant="a"] .va-nav-links { padding: 8px 20px 16px; }
     [data-variant="a"] .va-skills { grid-template-columns: 1fr; }
     [data-variant="a"] .va-method-item { padding: 28px 24px; }
     [data-variant="a"] .va-interests .va-container { flex-direction: column; gap: 12px; }
