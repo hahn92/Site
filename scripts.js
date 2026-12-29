@@ -1,7 +1,7 @@
 // ============================================
 //  HAHN — Neon Grid (variant A)
 //  Optimised: rAF-batched mouse effects, half-res
-//  canvas paused below the fold, robust iOS counter.
+//  canvas paused below the fold.
 // ============================================
 
 (function () {
@@ -198,43 +198,6 @@
     }, { rootMargin: '-40% 0px -50% 0px' });
     sections.forEach(s => dotObs.observe(s));
   }
-
-  // ===== Count-up (robust on iOS Safari) =====
-  // Strategy: prime each element to "0", then trigger via three layers of
-  // safety — immediate (if in viewport), IntersectionObserver, and a hard
-  // 2s timeout. iOS Safari sometimes drops the initial IO callback for
-  // elements that are already in the viewport at observe time.
-  function startCount(el) {
-    if (el._counted) return;
-    el._counted = true;
-    const target = +el.dataset.count;
-    const t0 = performance.now();
-    const dur = 1400;
-    function step(now) {
-      const p = Math.min(1, (now - t0) / dur);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased).toString();
-      if (p < 1) requestAnimationFrame(step);
-      else el.textContent = target.toString();
-    }
-    requestAnimationFrame(step);
-  }
-  function inViewport(el) {
-    const r = el.getBoundingClientRect();
-    return r.top < window.innerHeight && r.bottom > 0;
-  }
-  document.querySelectorAll('[data-count]').forEach(el => {
-    el.textContent = '0';
-    if (inViewport(el)) {
-      setTimeout(() => startCount(el), 200);
-    } else if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => {
-        if (es[0].isIntersecting) { startCount(el); io.disconnect(); }
-      }, { threshold: 0.1 });
-      io.observe(el);
-    }
-    setTimeout(() => startCount(el), 2000);
-  });
 
   // ===== Smooth-scroll nav anchors =====
   document.addEventListener('click', e => {
