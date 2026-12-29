@@ -5,7 +5,8 @@
   "packageManager": "pnpm@11.21.0",
   "scripts": {
     "minify:js": "terser scripts.js -o scripts.min.js --compress --mangle",
-    "minify:css": "cleancss -o styles.min.css styles.css"
+    "minify:css": "cleancss -o styles.min.css styles.css",
+    "traduce": "node traduce.mjs"
   },
   "devDependencies": {
     "clean-css-cli": "^5.6.3",

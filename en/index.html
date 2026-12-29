@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<!-- Generado por traduce.mjs desde index.html: no editar a mano -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+      // Idioma: manda lo que se eligió en el menú; si no, el del navegador.
+      (function () {
+        var elegido = null;
+        try { elegido = localStorage.getItem('idioma'); } catch (e) {}
+        document.addEventListener('click', function (e) {
+          var enlace = e.target.closest('.va-lang');
+          if (enlace) try { localStorage.setItem('idioma', enlace.hreflang); } catch (e) {}
+        });
+        // Solo se redirige desde el español: quien abre /en/ ya ha elegido.
+        if (document.documentElement.lang !== 'es') return;
+        if (!elegido) {
+          // Quien ya navega por el sitio se queda donde está, aunque no haya localStorage.
+          if (document.referrer.indexOf(location.origin + '/') === 0) return;
+          // Los buscadores rastrean en inglés y dejarían de indexar esta página.
+          if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+          elegido = 'en';
+          (navigator.languages || [navigator.language]).some(function (l) {
+            var codigo = l.slice(0, 2).toLowerCase();
+            if (codigo === 'es' || codigo === 'en') { elegido = codigo; return true; }
+          });
+        }
+        if (elegido === 'en') location.replace('en/' + location.pathname.split('/').pop() + location.search + location.hash);
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holman Hernandez · AI Builder and software engineer</title>
+    <meta name="description" content="Holman Hernandez, AI Builder in Bogotá: more than 12 years developing software, now building products with AI agents. Backend, mobile apps, cloud, browser games and projects.">
+    <meta name="author" content="Holman Hernandez">
+    <link rel="canonical" href="https://site.hahndev.com/en/">
+    <link rel="alternate" hreflang="es" href="https://site.hahndev.com/">
+    <link rel="alternate" hreflang="en" href="https://site.hahndev.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://site.hahndev.com/">
+    <meta name="theme-color" content="#030712">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_CO">
+    <meta property="og:url" content="https://site.hahndev.com/en/">
+    <meta property="og:title" content="Holman Hernandez · AI Builder and software engineer">
+    <meta property="og:description" content="AI Builder in Bogotá with more than 12 years in software development. Products built with AI, from idea to production.">
+    <meta property="og:image" content="https://site.hahndev.com/images/og-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Holman Hernandez, AI Builder and software engineer: more than 12 years of experience">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Holman Hernandez · AI Builder and software engineer">
+    <meta name="twitter:description" content="AI Builder in Bogotá with more than 12 years in software development. Products built with AI, from idea to production.">
+    <meta name="twitter:image" content="https://site.hahndev.com/images/og-en.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400&family=JetBrains+Mono:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400&family=JetBrains+Mono:wght@300;400;500;600&display=swap"></noscript>
+    <link rel="stylesheet" href="../styles.min.css">
+    <style>
+        html, body { margin:0; padding:0; background:#030712; min-height:100%; }
+        body { overflow-x: hidden; }
+    </style>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-32CT9Z3KVL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-32CT9Z3KVL');
+    </script>
+</head>
+<body>
+
+<div id="stage" data-variant="a">
+
+<div class="variant-scope" data-for-variant="a">
+    <canvas id="va-canvas" class="va-canvas"></canvas>
+    <div class="va-orb-1"></div>
+    <div class="va-orb-2"></div>
+
+    <nav class="va-nav" aria-label="Main">
+        <div class="va-container">
+            <a href="#" class="va-logo" aria-label="HAHN.DEV, home">
+                <span class="va-logo-mark" aria-hidden="true">H</span>
+                <span class="va-logo-text">HAHN<span>.DEV</span></span>
+            </a>
+            <div class="va-nav-links" id="va-nav-links">
+                <a href="#a-metodo">How I work</a>
+                <a href="#a-juegos">Games</a>
+                <a href="#a-proyectos">Projects</a>
+                <a href="#a-experiencia">Experience</a>
+                <a href="#a-contacto">Contact</a>
+            </div>
+            <div class="va-nav-end">
+                <div class="va-status">Bogotá, remote</div>
+                <a href="../" class="va-lang" hreflang="es" lang="es">Español</a>
+                <button type="button" class="va-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="va-nav-links">
+                    <svg class="va-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    <svg class="va-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="va-dots" aria-label="Sections">
+        <button type="button" class="va-dot active" data-target="inicio" data-label="Home" aria-label="Go to home"></button>
+        <button type="button" class="va-dot" data-target="conocimientos" data-label="Skills" aria-label="Go to skills"></button>
+        <button type="button" class="va-dot" data-target="metodo" data-label="How I work" aria-label="Go to how I work"></button>
+        <button type="button" class="va-dot" data-target="juegos" data-label="Games" aria-label="Go to games"></button>
+        <button type="button" class="va-dot" data-target="proyectos" data-label="Projects" aria-label="Go to projects"></button>
+        <button type="button" class="va-dot" data-target="experiencia" data-label="Experience" aria-label="Go to experience"></button>
+        <button type="button" class="va-dot" data-target="contacto" data-label="Contact" aria-label="Go to contact"></button>
+    </nav>
+
+    <main class="va-main">
+        <section class="va-hero" data-section="inicio">
+            <div class="va-container">
+                <div class="va-hero-grid">
+                    <div class="va-hero-content">
+                        <h1 class="va-h1">Holman Hernandez</h1>
+                        <p class="va-hero-role">I build products with AI, <span class="va-grad">from idea to production.</span></p>
+                        <p class="va-hero-sub">AI Builder in Bogotá with more than 12 years developing software: APIs, mobile apps, cloud infrastructure and distributed systems at regional scale. Today I use that experience to direct AI agents, and to build the tools and rules that keep their code maintainable, verifiable and secure.</p>
+                        <div class="va-cta-group">
+                            <a href="#a-proyectos" class="va-btn va-btn-primary" data-magnetic>
+                                See my work
+                            </a>
+                            <a href="#a-contacto" class="va-btn va-btn-ghost" data-magnetic>Contact me</a>
+                        </div>
+                        <a href="#a-juegos" class="va-hero-play">
+                            <span class="va-hero-play-tag">Games</span>
+                            <span>ChronoRunner, Plataformer and the new Cervecería JD</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+
+                    <aside class="va-hero-side">
+                        <div class="va-stat-card">
+                            <div class="va-stat-label">Years of experience</div>
+                            <div class="va-stat-value">12<small>+</small></div>
+                            <div class="va-stat-desc">From web developer to AI Builder</div>
+                        </div>
+                        <a href="projects.html" class="va-stat-card">
+                                <div class="va-stat-label">Published projects</div>
+                                <div class="va-stat-value">13</div>
+                                <div class="va-stat-desc">Apps, games and tools you can try now</div>
+                            </a>
+                        <a href="https://www.linkedin.com/in/holman-alexander-hernandez-nieto/" target="_blank" rel="noopener" class="va-stat-card">
+                                <div class="va-stat-label">LinkedIn profile</div>
+                                <div class="va-stat-value va-stat-link">See my career <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></div>
+                                <div class="va-stat-desc">Companies and roles in detail</div>
+                            </a>
+                    </aside>
+                </div>
+            </div>
+            <div class="va-scroll-hint">
+                <span>Scroll</span>
+                <div class="va-scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="a-conocimientos" class="va-section va-stack-section" data-section="conocimientos">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <h2 class="va-section-title">What I can do</h2>
+                    </div>
+                    <div class="va-section-note">Areas I have worked on in production and keep practicing in my own projects.</div>
+                </div>
+                <div class="va-skills">
+                    <article class="va-skill">
+                        <h3>Applied AI and agents</h3>
+                        <p>Development directed through coding agents, MCP servers that connect them to real tools, RAG, fine-tuning and classification models that automate business decisions.</p>
+                        <div class="va-proj-tags"><span>Claude Code</span><span>Agents</span><span>MCP</span><span>LLMs</span><span>RAG</span><span>Fine-tuning</span></div>
+                    </article>
+                    <article class="va-skill">
+                        <h3>Backend and APIs</h3>
+                        <p>Design of APIs and core system modules: data modeling, integrations and services used by other teams and applications.</p>
+                        <div class="va-proj-tags"><span>Python</span><span>Django</span><span>FastAPI</span><span>Java</span><span>Spring</span><span>Node.js</span><span>Go</span><span>Rust</span></div>
+                    </article>
+                    <article class="va-skill">
+                        <h3>Mobile</h3>
+                        <p>Native iOS, hybrid and cross-platform apps, and technical leadership of a mobile development team.</p>
+                        <div class="va-proj-tags"><span>Swift</span><span>Kotlin</span><span>React Native</span><span>Ionic</span><span>Angular</span></div>
+                    </article>
+                    <article class="va-skill">
+                        <h3>Frontend and web</h3>
+                        <p>Web interfaces and SPAs, without libraries when they aren't needed, processing in the browser so data never leaves the device.</p>
+                        <div class="va-proj-tags"><span>React</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind</span></div>
+                    </article>
+                    <article class="va-skill">
+                        <h3>Cloud and continuous delivery</h3>
+                        <p>Cloud infrastructure and CI/CD pipelines for frequent deployments, with reproducible builds and low risk.</p>
+                        <div class="va-proj-tags"><span>AWS</span><span>GCP</span><span>Azure</span><span>CI/CD</span><span>Git</span></div>
+                    </article>
+                    <article class="va-skill">
+                        <h3>3D graphics and games</h3>
+                        <p>Browser games with WebGL: a 3D endless runner, 2D platformers and a brewing arcade game, with custom collision physics, procedural generation, Web Audio music and keyboard, gamepad and touch controls.</p>
+                        <div class="va-proj-tags"><span>Babylon.js</span><span>Phaser</span><span>WebGL</span><span>Web Audio</span><span>Canvas</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-metodo" class="va-section" data-section="metodo">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <h2 class="va-section-title">How I build with AI</h2>
+                    </div>
+                    <div class="va-section-note">Principles I apply to every project, personal ones included.</div>
+                </div>
+                <div class="va-method">
+                    <div class="va-method-item">
+                        <h3>Agents with guardrails</h3>
+                        <p>I work with coding agents every day, but with rules. The rules for all my projects (dependencies, tests, security, git) live in my own MCP server, which agents check before acting, and hooks block any command that breaks them and suggest the right one.</p>
+                    </div>
+                    <div class="va-method-item">
+                        <h3>Tools for AI</h3>
+                        <p>What I'm missing, I build: an MCP server that lets agents check the state of my server, and Claude Code mods that show the usage of each session and hand simple tasks to a lighter model.</p>
+                    </div>
+                    <div class="va-method-item">
+                        <h3>Nothing counts as done until it's tested</h3>
+                        <p>When AI writes fast, checking has to get better. BoxApp has more than 780 tests; in Plataformer and Crystal Caves, a program plays through every level with the game's real physics to prove it can be finished.</p>
+                    </div>
+                    <div class="va-method-item">
+                        <h3>Reproducible builds</h3>
+                        <p>What gets deployed is always generated from source, never edited by hand: minified and with a content hash in the name, so the browser never serves an old version.</p>
+                    </div>
+                    <div class="va-method-item">
+                        <h3>One change, one commit</h3>
+                        <p>Small commits, with messages that explain why and a diff reviewed before committing. My repositories are mirrored to two remotes: GitHub and my own Git server.</p>
+                    </div>
+                    <div class="va-method-item">
+                        <h3>Privacy by default</h3>
+                        <p>If data doesn't need to leave the device, it doesn't. My image, favicon and résumé tools process everything in the browser, with no servers or uploads.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-juegos" class="va-section va-games" data-section="juegos">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <h2 class="va-section-title">Games you can play now</h2>
+                    </div>
+                    <div class="va-section-note">They run in the browser, nothing to install: keyboard, gamepad or touchscreen, depending on the game.</div>
+                </div>
+
+                <div class="va-projects">
+                    <article class="va-proj va-proj-featured">
+                        <div class="va-proj-media">
+                            <img src="../images/chronorunner.webp" alt="ChronoRunner gameplay: the runner collects coins in a medieval village, next to a goblin that can be knocked down" loading="eager" fetchpriority="high" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Endless runner 3D</span></div>
+                            <h3>ChronoRunner</h3>
+                            <p class="va-proj-sub">A race through the ages</p>
+                            <p>Run through five eras, from a medieval village to a space station. Knock down monsters, pick a path at each fork, slow time with the Cronofreno and beat the Cronoeco in story mode. With 13 characters, each with their own power, 54 achievements and daily missions.</p>
+                            <div class="va-proj-points-label">Under the hood</div>
+                            <ul class="va-proj-points">
+                                <li>Track and models are pooled: no mesh is created or destroyed during a run.</li>
+                                <li>Challenges by link, no server: the track comes from a seed and your rival runs beside you as a ghost.</li>
+                                <li>Automatic quality: below 50 fps, it lowers resolution and effects step by step.</li>
+                            </ul>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Gamepad</span><span>Touch</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://chronorunner.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play va-proj-link-main" aria-label="Play ChronoRunner">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-featured va-proj-flip">
+                        <div class="va-proj-media">
+                            <img src="../images/platformer.webp" class="va-crop-hud" alt="Plataformer gameplay in the Fungal Forest: giant mushrooms, bridges over water and a sun with rays" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>2D platformer</span></div>
+                            <h3>Plataformer</h3>
+                            <p class="va-proj-sub">An adventure in every weather</p>
+                            <p>12 worlds where the weather changes how you play: burning sun, headwinds, ice, lightning and pitch-dark caves. Ten powers that open secret areas, wall jumps, a final boss with three phases, challenges with crowns, races against your own ghost, a procedural endless mode and a daily challenge that is the same for everyone.</p>
+                            <div class="va-proj-points-label">Under the hood</div>
+                            <ul class="va-proj-points">
+                                <li>Custom collision physics on a tile grid, with no physics engine.</li>
+                                <li>Landscapes, water and light drawn by the game itself, and a level editor you share by link.</li>
+                                <li>More than 220 automated tests and a run through every map with the game's physics: everything you see can be reached.</li>
+                            </ul>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>Procedural</span><span>Gamepad</span><span>Touch</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://platformer.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play va-proj-link-main" aria-label="Play Plataformer">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <span class="va-proj-badge">New</span>
+                            <img src="../images/cerveceriajd.webp" alt="The Cervecería JD storefront at dusk, in pixel art, with its windows lit" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Arcade</span></div>
+                            <h3>Cervecería JD</h3>
+                            <p class="va-proj-sub">Brew, serve and survive</p>
+                            <p>Mill, mash and ferment craft beer while customers wait for their pint. Seven shifts complicated by a cat, an inspector and a blackout, plus an endless shift, challenges and upgrades. For adults only.</p>
+                            <div class="va-proj-tags"><span>Phaser</span><span>TypeScript</span><span>Pixel art</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://cerveceriajd.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Cervecería JD">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <img src="../images/crystalcaves.webp" alt="Crystal Caves gameplay: the miner runs through a purple quartz chamber with an electric beam, a spider hanging from the ceiling, a mushroom, glowing crystals and toxic slime" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Platformer</span></div>
+                            <h3>Crystal Caves</h3>
+                            <p class="va-proj-sub">A mining adventure</p>
+                            <p>12 pixel art levels across six areas of a mine, from the frozen shaft to the basalt forge: collect every crystal to open the exit. With medals, an endless mode whose levels can always be finished, and a level creator.</p>
+                            <div class="va-proj-tags"><span>WebGL</span><span>Procedural</span><span>Web Audio</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://crystalcaves.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Crystal Caves">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <img src="../images/towerdefender.webp" alt="Mazing gameplay: skeletons coming out of the mist toward the towers and the castle" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2026</span><span>Tower defense 3D</span></div>
+                            <h3>Mazing</h3>
+                            <p>20 waves of 12 enemy types that advance hidden in thick mist toward your maze of towers. Inventions that unlock weapons, 4 maps, dynamic weather and an endless mode.</p>
+                            <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Strategy</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Mazing">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <img src="../images/games.webp" alt="Game catalog: Snake, Tetris, Pong, Breakout, 2048 and more" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2024–2026</span><span>Classics</span></div>
+                            <h3>Games</h3>
+                            <p class="va-proj-sub">A catalog of 80 games</p>
+                            <p>80 classics made with JavaScript and CSS (Snake, Tetris, Pong, 2048…) with search, 17 categories and the option to save them for offline play.</p>
+                            <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Games">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Games">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-proyectos" class="va-section" data-section="proyectos">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <h2 class="va-section-title">Featured projects</h2>
+                    </div>
+                    <div class="va-section-note">Published apps and tools you can try right now.</div>
+                </div>
+
+                <div class="va-projects">
+                    <article class="va-proj va-proj-featured">
+                        <div class="va-proj-media">
+                            <img src="../images/boxapp.webp" alt="BoxApp home page: your boxing coach in your pocket" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta">
+                                <span>2024</span>
+                                <span>Android</span>
+                            </div>
+                            <h3>BoxApp</h3>
+                            <p class="va-proj-sub">Professional boxing training</p>
+                            <p>Mobile app in React Native: round timer with preparation and rest, a voice coach (TTS) that calls out combinations, a fighter card with weight and class, and progress charts. Free, no sign-up, and your data stays on your device.</p>
+                            <div class="va-proj-tags">
+                                <span>React Native</span><span>Expo</span><span>TTS</span><span>Health &amp; Fitness</span>
+                            </div>
+                            <div class="va-proj-links">
+                                <a href="https://boxapp.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: BoxApp">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                <a href="https://play.google.com/store/apps/details?id=com.hahn.boxapp" target="_blank" rel="noopener" class="va-proj-link" aria-label="Google Play: BoxApp">Google Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                <a href="https://github.com/hahn92/BoxAppWeb" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for BoxApp">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <img src="../images/cv.webp" alt="WebCV: generate your résumé from a LinkedIn export" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2024–2026</span><span>Productivity</span></div>
+                            <h3>WebCV</h3>
+                            <p class="va-proj-sub">Résumé builder</p>
+                            <p>Import your LinkedIn profile (PDF or CSV export) and it fills in your résumé automatically. Live preview, 30 templates and PDF in A4 or Letter. Free, with no external APIs.</p>
+                            <div class="va-proj-tags"><span>React</span><span>TypeScript</span><span>Tailwind</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://cv.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: WebCV">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                <a href="https://github.com/hahn92/curriculum_vitae_react" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for WebCV">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="va-proj va-proj-half">
+                        <div class="va-proj-media">
+                            <img src="../images/boxin.webp" alt="Bogotá D.C. Boxing Club home page" loading="lazy" width="1280" height="800">
+                        </div>
+                        <div class="va-proj-body">
+                            <div class="va-proj-meta"><span>2023</span><span>Sports club</span></div>
+                            <h3>Bogotá D.C. Boxing Club</h3>
+                            <p>Management platform for a boxing club: classes by level and age, bookings, gallery, social media and direct contact through WhatsApp.</p>
+                            <div class="va-proj-tags"><span>Full-stack</span><span>Node.js</span><span>Express</span><span>JavaScript</span></div>
+                            <div class="va-proj-links">
+                                <a href="https://bogotadcboxingclub.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: Bogotá D.C. Boxing Club">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                <a href="https://github.com/hahn92/bogota_d.c._boxing_club" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Bogotá D.C. Boxing Club">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="va-private">
+                    <h3 class="va-proj-group-title">Unpublished projects <em>Closed source and no public demo; just an outline here</em></h3>
+                    <div class="va-private-grid">
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>AI and MCP</div>
+                            <h4>NAS MCP server</h4>
+                            <p>Connects AI agents to my home server in read-only mode and serves them the development rules for all my projects.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>MCP</span><span>Docker</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>AI and Claude Code</div>
+                            <h4>Claude Code mods</h4>
+                            <p>A bar with the model, context and usage of each session, and a mod that hands simple git tasks to a lighter model.</p>
+                            <div class="va-proj-tags"><span>Claude Code</span><span>Hooks</span><span>Plugins</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Retail and microservices</div>
+                            <h4>SurtiHogar</h4>
+                            <p>Point of sale, inventory, supplier purchases and store credit for neighborhood shops. Five microservices that communicate through events; the reporting one has already moved from Java to Rust.</p>
+                            <div class="va-proj-tags"><span>Java 21</span><span>Spring Boot</span><span>Rust</span><span>Kafka</span><span>Angular</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Automation</div>
+                            <h4>Orchestrator</h4>
+                            <p>A cron replacement with a web interface: schedules you change without restarting, retries, a history of every run and alerts when something fails.</p>
+                            <div class="va-proj-tags"><span>Python</span><span>FastAPI</span><span>Docker</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Personal finance</div>
+                            <h4>Finances</h4>
+                            <p>Accounts, cards and loans in a single lightweight container, with the database encrypted on disk and no CDN dependencies.</p>
+                            <div class="va-proj-tags"><span>FastAPI</span><span>HTMX</span><span>SQLCipher</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>macOS desktop</div>
+                            <h4>ToolDesk</h4>
+                            <p>Menu bar app: the Mac's CPU, memory, network and ports at a glance, plus a tab of developer utilities.</p>
+                            <div class="va-proj-tags"><span>Rust</span><span>Tauri</span><span>Leptos</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Radio frequency</div>
+                            <h4>Sonda</h4>
+                            <p>Live dashboard of nearby Wi-Fi networks and Bluetooth devices, based on passive listening: it doesn't decrypt or inject anything.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>Swift</span><span>SQLite</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Productivity</div>
+                            <h4>Lists</h4>
+                            <p>Groceries, to-dos and trips: compares the price of each item by store and lays out a printable sheet that uses the whole page.</p>
+                            <div class="va-proj-tags"><span>FastAPI</span><span>HTMX</span><span>SQLite</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Messaging</div>
+                            <h4>WhatsApp bot</h4>
+                            <p>Command bot that runs on a Raspberry Pi, with no production dependencies and no open ports on the router.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>Twilio</span><span>Raspberry Pi</span></div>
+                        </article>
+                    </div>
+                </div>
+
+                <div style="text-align:center; margin-top: 48px;">
+                    <a href="projects.html" class="va-btn va-btn-ghost" data-magnetic>
+                        See all projects
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-experiencia" class="va-section" data-section="experiencia">
+            <div class="va-container">
+                <div class="va-section-head">
+                    <div>
+                        <h2 class="va-section-title">Experience</h2>
+                    </div>
+                    <div class="va-section-note">From web development to building with AI. Companies are on my LinkedIn.</div>
+                </div>
+                <div class="va-timeline">
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Mar 2026 – Present</div>
+                        <div class="va-tl-title">Software Engineer</div>
+                        <div class="va-tl-place">Regional marketplace, remote</div>
+                        <div class="va-tl-desc">Distributed systems and performance at one of the largest marketplaces in Latin America, with a focus on good engineering practices at scale.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Jul 2023 – Mar 2026</div>
+                        <div class="va-tl-title">Technical Lead</div>
+                        <div class="va-tl-place">Mobile and AI, remote</div>
+                        <div class="va-tl-desc">Led the mobile development team and the technical architecture. Improved delivery with CI/CD and implemented classification models that automate business decisions.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Jul 2022 – Jun 2023</div>
+                        <div class="va-tl-title">Development Analyst</div>
+                        <div class="va-tl-place">Backend and mobile</div>
+                        <div class="va-tl-desc">Design of APIs, integrations and features for mobile apps in production.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">May 2022 – Jun 2022</div>
+                        <div class="va-tl-title">Senior Backend Developer</div>
+                        <div class="va-tl-place">Social commerce</div>
+                        <div class="va-tl-desc">Python/Django backend for a social commerce platform expanding across the region.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Mar 2021 – Apr 2022</div>
+                        <div class="va-tl-title">Backend Developer</div>
+                        <div class="va-tl-place">Java/Spring and hybrid apps</div>
+                        <div class="va-tl-desc">Backend modules in Java/Spring and hybrid applications with Angular and Ionic.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Sep 2017 – Feb 2021</div>
+                        <div class="va-tl-title">Backend Developer</div>
+                        <div class="va-tl-place">Full stack, cloud and iOS</div>
+                        <div class="va-tl-desc">Solution and infrastructure design on AWS. Core system modules in Python/Django and Java/Spring, native iOS apps in Swift, hybrid Android apps with Angular and Ionic, and web interfaces with AngularJS and React.</div>
+                    </div>
+                    <div class="va-tl-item">
+                        <div class="va-tl-year">Jan 2016 – Dec 2016</div>
+                        <div class="va-tl-title">Web Developer</div>
+                        <div class="va-tl-place">Freelance, remote</div>
+                        <div class="va-tl-desc">First professional projects: custom web development for independent clients.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-intereses" class="va-interests" data-section="intereses">
+            <div class="va-container">
+                <h2 class="va-interests-label">Outside of code</h2>
+                <p><strong>Boxing, soccer, video games, books, AI and cybersecurity.</strong> Boxing is behind BoxApp and the club's website; video games are behind ChronoRunner, Plataformer and the other games in this portfolio.</p>
+            </div>
+        </section>
+
+        <section id="a-contacto" class="va-contact" data-section="contacto">
+            <div class="va-container">
+                <h2>Let's talk about your <span>next</span> project.</h2>
+                <p class="va-contact-desc">Have an AI product in mind, an opportunity or a technical question? Write to me and I'll reply within 24 hours.</p>
+                <div class="va-cta-group" style="justify-content: center;">
+                    <a href="mailto:hahn92@hotmail.com" class="va-btn va-btn-primary" data-magnetic>
+                        hahn92@hotmail.com
+                    </a>
+                </div>
+                <div class="va-contact-links" style="margin-top: 32px;">
+                    <a href="https://github.com/hahn92" target="_blank" rel="noopener" class="va-proj-link">GitHub <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                    <a href="https://www.linkedin.com/in/holman-alexander-hernandez-nieto/" target="_blank" rel="noopener" class="va-proj-link">LinkedIn <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="va-footer">
+            <div class="va-container" style="display:flex; justify-content:space-between; width:100%; gap:20px; flex-wrap:wrap;">
+                <span>© 2026 Holman Hernandez, Bogotá, Colombia</span>
+                <div class="va-footer-links">
+                    <a href="mailto:hahn92@hotmail.com">Email</a>
+                    <a href="https://github.com/hahn92" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/holman-alexander-hernandez-nieto/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+</div>
+</div>
+
+<script src="../scripts.min.js"></script>
+</body>
+</html>

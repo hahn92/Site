@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<!-- Generado por traduce.mjs desde projects.html: no editar a mano -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+      // Idioma: manda lo que se eligió en el menú; si no, el del navegador.
+      (function () {
+        var elegido = null;
+        try { elegido = localStorage.getItem('idioma'); } catch (e) {}
+        document.addEventListener('click', function (e) {
+          var enlace = e.target.closest('.va-lang');
+          if (enlace) try { localStorage.setItem('idioma', enlace.hreflang); } catch (e) {}
+        });
+        // Solo se redirige desde el español: quien abre /en/ ya ha elegido.
+        if (document.documentElement.lang !== 'es') return;
+        if (!elegido) {
+          // Quien ya navega por el sitio se queda donde está, aunque no haya localStorage.
+          if (document.referrer.indexOf(location.origin + '/') === 0) return;
+          // Los buscadores rastrean en inglés y dejarían de indexar esta página.
+          if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+          elegido = 'en';
+          (navigator.languages || [navigator.language]).some(function (l) {
+            var codigo = l.slice(0, 2).toLowerCase();
+            if (codigo === 'es' || codigo === 'en') { elegido = codigo; return true; }
+          });
+        }
+        if (elegido === 'en') location.replace('en/' + location.pathname.split('/').pop() + location.search + location.hash);
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects · Holman Hernandez</title>
+    <meta name="description" content="Games, apps and web tools by Holman Hernandez: ChronoRunner, Plataformer, Cervecería JD, Crystal Caves, Mazing Tower Defense, BoxApp, FormatConverter and more.">
+    <link rel="canonical" href="https://site.hahndev.com/en/projects.html">
+    <link rel="alternate" hreflang="es" href="https://site.hahndev.com/projects.html">
+    <link rel="alternate" hreflang="en" href="https://site.hahndev.com/en/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://site.hahndev.com/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_CO">
+    <meta property="og:url" content="https://site.hahndev.com/en/projects.html">
+    <meta property="og:title" content="Projects · Holman Hernandez">
+    <meta property="og:description" content="Published games, apps and web tools you can try right now.">
+    <meta property="og:image" content="https://site.hahndev.com/images/og-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://site.hahndev.com/images/og-en.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap"></noscript>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.min.css">
+    <style>
+        html, body { margin:0; padding:0; background:#030712; min-height:100%; }
+        body { overflow-x: hidden; }
+        .proj-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #64748b;
+            text-decoration: none;
+            transition: color 0.2s;
+            margin-bottom: 48px;
+        }
+        .proj-back:hover { color: #94a3b8; }
+        .proj-back svg { width: 14px; height: 14px; }
+    </style>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-32CT9Z3KVL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-32CT9Z3KVL');
+    </script>
+</head>
+<body>
+
+<div id="stage" data-variant="a">
+
+<div class="variant-scope" data-for-variant="a">
+    <canvas id="va-canvas" class="va-canvas"></canvas>
+    <div class="va-orb-1"></div>
+    <div class="va-orb-2"></div>
+
+    <nav class="va-nav" aria-label="Main">
+        <div class="va-container">
+            <a href="index.html" class="va-logo" aria-label="HAHN.DEV, home">
+                <span class="va-logo-mark" aria-hidden="true">H</span>
+                <span class="va-logo-text">HAHN<span>.DEV</span></span>
+            </a>
+            <div class="va-nav-links" id="va-nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#a-metodo">How I work</a>
+                <a href="index.html#a-experiencia">Experience</a>
+                <a href="index.html#a-contacto">Contact</a>
+            </div>
+            <div class="va-nav-end">
+                <div class="va-status">Bogotá, remote</div>
+                <a href="../projects.html" class="va-lang" hreflang="es" lang="es">Español</a>
+                <button type="button" class="va-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="va-nav-links">
+                    <svg class="va-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    <svg class="va-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="va-main">
+        <section class="va-section" style="padding-top: 128px;">
+            <div class="va-container">
+                <a href="index.html" class="proj-back">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                    Back to home
+                </a>
+                <div class="va-section-head">
+                    <div>
+                        <h1 class="va-section-title">All projects</h1>
+                    </div>
+                    <div class="va-section-note">13 published games, apps and tools, and 9 private projects.</div>
+                </div>
+
+                <nav class="va-proj-jump" aria-label="Project categories">
+                    <a href="#juegos">Games <span>6</span></a>
+                    <a href="#apps">Apps &amp; sites <span>3</span></a>
+                    <a href="#herramientas">Tools <span>4</span></a>
+                    <a href="#privados">Private <span>9</span></a>
+                </nav>
+
+                <div id="juegos" class="va-proj-group va-games">
+                    <h2 class="va-proj-group-title">Games <em>In the browser, nothing to install</em></h2>
+                    <div class="va-projects">
+
+                        <article class="va-proj va-proj-featured">
+                            <div class="va-proj-media">
+                                <img src="../images/chronorunner.webp" alt="ChronoRunner gameplay: the runner collects coins in a medieval village, next to a goblin that can be knocked down" loading="eager" fetchpriority="high" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Endless runner 3D</span></div>
+                                <h3>ChronoRunner</h3>
+                                <p class="va-proj-sub">A race through the ages</p>
+                                <p>Run through five eras, from a medieval village to a space station. Knock down monsters, pick a path at each fork, slow time with the Cronofreno and beat the Cronoeco in story mode. With 13 characters, each with their own power, 54 achievements and daily missions.</p>
+                                <div class="va-proj-points-label">Under the hood</div>
+                                <ul class="va-proj-points">
+                                    <li>Track and models are pooled: no mesh is created or destroyed during a run.</li>
+                                    <li>Challenges by link, no server: the track comes from a seed and your rival runs beside you as a ghost.</li>
+                                    <li>Automatic quality: below 50 fps, it lowers resolution and effects step by step.</li>
+                                </ul>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>Gamepad</span><span>Touch</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://chronorunner.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play va-proj-link-main" aria-label="Play ChronoRunner">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-featured va-proj-flip">
+                            <div class="va-proj-media">
+                                <img src="../images/platformer.webp" class="va-crop-hud" alt="Plataformer gameplay in the Fungal Forest: giant mushrooms, bridges over water and a sun with rays" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>2D platformer</span></div>
+                                <h3>Plataformer</h3>
+                                <p class="va-proj-sub">An adventure in every weather</p>
+                                <p>12 worlds where the weather changes how you play: burning sun, headwinds, ice, lightning and pitch-dark caves. Ten powers that open secret areas, wall jumps, a final boss with three phases, challenges with crowns, races against your own ghost, a procedural endless mode and a daily challenge that is the same for everyone.</p>
+                                <div class="va-proj-points-label">Under the hood</div>
+                                <ul class="va-proj-points">
+                                    <li>Custom collision physics on a tile grid, with no physics engine.</li>
+                                    <li>Landscapes, water and light drawn by the game itself, and a level editor you share by link.</li>
+                                    <li>More than 220 automated tests and a run through every map with the game's physics: everything you see can be reached.</li>
+                                </ul>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>Procedural</span><span>Gamepad</span><span>Touch</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://platformer.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-play va-proj-link-main" aria-label="Play Plataformer">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge">New</span>
+                                <img src="../images/cerveceriajd.webp" alt="The Cervecería JD storefront at dusk, in pixel art, with its windows lit" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Arcade</span></div>
+                                <h3>Cervecería JD</h3>
+                                <p class="va-proj-sub">Brew, serve and survive</p>
+                                <p>Chaotic pixel art arcade: mill, mash, boil and ferment craft beer with your own recipes while customers wait for their pint. Seven shifts complicated by the cat, the clogged sink, the health inspector and a blackout; an endless shift, challenges, nine upgrades and a recipe book. In Spanish and English, with keyboard, gamepad or phone. For adults only.</p>
+                                <div class="va-proj-tags"><span>Phaser</span><span>TypeScript</span><span>Pixel art</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://cerveceriajd.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Cervecería JD">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/crystalcaves.webp" alt="Crystal Caves gameplay: the miner runs through a purple quartz chamber with an electric beam, a spider hanging from the ceiling, a mushroom, glowing crystals and toxic slime" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Platformer</span></div>
+                                <h3>Crystal Caves</h3>
+                                <p class="va-proj-sub">A mining adventure</p>
+                                <p>Pixel art platformer across 12 levels and six areas of a mine: collect every crystal to open the exit and dodge slime, saws, spiders that drop from the ceiling and shielded beetles. Custom WebGL engine with dynamic lighting, an endless mode with levels generated and checked with the game's physics, medals and a level creator. Play with keyboard, gamepad or phone.</p>
+                                <div class="va-proj-tags"><span>WebGL</span><span>Procedural</span><span>Web Audio</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://crystalcaves.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Crystal Caves">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/towerdefender.webp" alt="Mazing gameplay: skeletons coming out of the mist toward the towers and the castle" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Tower defense 3D</span></div>
+                                <h3>Mazing</h3>
+                                <p>Withstand 20 waves of 12 enemy types, each with its own resistances, that advance hidden in thick mist until they reach your maze of towers. Discover inventions (Archery, Gunpowder, Cryogenics…) that unlock new weapons. 4 maps, 4 difficulty levels, dynamic weather and an endless mode.</p>
+                                <div class="va-proj-tags"><span>Babylon.js</span><span>WebGL</span><span>JavaScript</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://towerdefender.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Mazing">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/games.webp" alt="Game catalog: Snake, Tetris, Pong, Breakout, 2048 and more" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2024–2026</span><span>Classics</span></div>
+                                <h3>Games</h3>
+                                <p class="va-proj-sub">A catalog of 80 games</p>
+                                <p>80 classic games made with JavaScript and CSS (Snake, Tetris, Pong, 2048, Space Invaders…) with search, filters for 17 categories and the option to save them all for offline play.</p>
+                                <div class="va-proj-tags"><span>JavaScript</span><span>CSS3</span><span>Offline</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://games.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Play Games">Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/Games" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Games">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="apps" class="va-proj-group">
+                    <h2 class="va-proj-group-title">Apps &amp; sites</h2>
+                    <div class="va-projects">
+
+                        <article class="va-proj va-proj-featured">
+                            <div class="va-proj-media">
+                                <img src="../images/boxapp.webp" alt="BoxApp home page: your boxing coach in your pocket" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta">
+                                    <span>2024</span>
+                                    <span>Android</span>
+                                </div>
+                                <h3>BoxApp</h3>
+                                <p class="va-proj-sub">Professional boxing training</p>
+                                <p>Mobile app in React Native: round timer with preparation and rest, a voice coach (TTS) that calls out combinations, a fighter card with weight and class, and progress charts. Free, no sign-up, and your data stays on your device.</p>
+                                <div class="va-proj-tags">
+                                    <span>React Native</span><span>Expo</span><span>TTS</span><span>Health &amp; Fitness</span>
+                                </div>
+                                <div class="va-proj-links">
+                                    <a href="https://boxapp.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: BoxApp">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.hahn.boxapp" target="_blank" rel="noopener" class="va-proj-link" aria-label="Google Play: BoxApp">Google Play <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/BoxAppWeb" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for BoxApp">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/boxin.webp" alt="Bogotá D.C. Boxing Club home page" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2023</span><span>Sports club</span></div>
+                                <h3>Bogotá D.C. Boxing Club</h3>
+                                <p>Management platform for a boxing club: classes by level and age, bookings, gallery, social media and direct contact through WhatsApp.</p>
+                                <div class="va-proj-tags"><span>Full-stack</span><span>Node.js</span><span>Express</span><span>JavaScript</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://bogotadcboxingclub.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: Bogotá D.C. Boxing Club">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/bogota_d.c._boxing_club" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Bogotá D.C. Boxing Club">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <span class="va-proj-badge">Paused</span>
+                                <img src="../images/seguridad.png" alt="Daily edition of The Secure Byte News" loading="lazy" width="1024" height="553">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2024</span><span>Automation</span></div>
+                                <h3>The Secure Byte News</h3>
+                                <p>Automatically generated daily cyber intelligence bulletin: it gathers news from several sources, publishes them by edition and lets you filter by source and date. CI/CD pipeline with a Django backend.</p>
+                                <div class="va-proj-tags"><span>Python</span><span>Django</span><span>CI/CD</span><span>OSINT</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://thesecurebytenews.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: The Secure Byte News">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/Ciberseguridad" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for The Secure Byte News">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="herramientas" class="va-proj-group">
+                    <h2 class="va-proj-group-title">Tools <em>100% in the browser, your files never leave the device</em></h2>
+                    <div class="va-projects">
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/cv.webp" alt="WebCV: generate your résumé from a LinkedIn export" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2024–2026</span><span>Productivity</span></div>
+                                <h3>WebCV</h3>
+                                <p class="va-proj-sub">Résumé builder</p>
+                                <p>Import your LinkedIn profile (PDF or CSV export) and it fills in your résumé automatically. Live preview, 30 templates and PDF in A4 or Letter. Free, with no external APIs.</p>
+                                <div class="va-proj-tags"><span>React</span><span>TypeScript</span><span>Tailwind</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://cv.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: WebCV">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/curriculum_vitae_react" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for WebCV">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/imagemetadata.webp" alt="Metadata report for a photo with a GPS coordinates warning" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>Privacy</span></div>
+                                <h3>Image Metadata</h3>
+                                <p class="va-proj-sub">Metadata reader</p>
+                                <p>Extracts EXIF metadata from JPG, PNG, TIFF, HEIC, WEBP and GIF: camera, exposure, GPS, SHA-256 hashes and the real format from magic bytes. Warns you when an image exposes personal data such as location or authorship. Exports to JSON.</p>
+                                <div class="va-proj-tags"><span>JavaScript</span><span>EXIF</span><span>Privacy</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://imagemetadata.hahndev.com" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: Image Metadata">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/Images" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Image Metadata">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/formatconverter.webp" alt="Batch conversion of images to WebP with the size saved on each one" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>No dependencies</span></div>
+                                <h3>FormatConverter</h3>
+                                <p class="va-proj-sub">Image converter</p>
+                                <p>Batch conversion between JPG, PNG, WebP, AVIF and BMP (it also accepts GIF, TIFF, ICO, SVG and HEIC), with quality control and a background for transparent images. Processes in a Web Worker with OffscreenCanvas and saves with the File System Access API. Vanilla JS, no libraries.</p>
+                                <div class="va-proj-tags"><span>JavaScript</span><span>Web Workers</span><span>WebP</span><span>AVIF</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://formatconverter.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: FormatConverter">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/convertidor-formatos" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for FormatConverter">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="va-proj va-proj-half">
+                            <div class="va-proj-media">
+                                <img src="../images/favicongenerator.webp" alt="Preview of the generated favicons in every size" loading="lazy" width="1280" height="800">
+                            </div>
+                            <div class="va-proj-body">
+                                <div class="va-proj-meta"><span>2026</span><span>No dependencies</span></div>
+                                <h3>Favicon Generator</h3>
+                                <p class="va-proj-sub">PWA &amp; mobile assets</p>
+                                <p>Generates the full set of favicons and assets for web, PWA, iOS and Android (16 to 512 px) from one master image. Builds native .ico files with ArrayBuffer/DataView, and outputs the site.webmanifest and an HTML snippet ready to paste.</p>
+                                <div class="va-proj-tags"><span>JavaScript</span><span>Canvas API</span><span>PWA</span></div>
+                                <div class="va-proj-links">
+                                    <a href="https://favicongenerator.hahndev.com/" target="_blank" rel="noopener" class="va-proj-link va-proj-link-main" aria-label="Visit site: Favicon Generator">Visit site <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                    <a href="https://github.com/hahn92/favicon-generator" target="_blank" rel="noopener" class="va-proj-link" aria-label="Code for Favicon Generator">Code <span class="va-ext" aria-hidden="true">↗&#xFE0E;</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="privados" class="va-proj-group">
+                    <h2 class="va-proj-group-title">Private <em>Closed source and no public demo; just an outline here</em></h2>
+                    <div class="va-private-grid">
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>AI and MCP</div>
+                            <h3>NAS MCP server</h3>
+                            <p>Connects AI agents to my home server in read-only mode and serves them the development rules for all my projects.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>MCP</span><span>Docker</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>AI and Claude Code</div>
+                            <h3>Claude Code mods</h3>
+                            <p>A bar with the model, context and usage of each session, and a mod that hands simple git tasks to a lighter model.</p>
+                            <div class="va-proj-tags"><span>Claude Code</span><span>Hooks</span><span>Plugins</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Retail and microservices</div>
+                            <h3>SurtiHogar</h3>
+                            <p>Point of sale, inventory, supplier purchases and store credit for neighborhood shops. Five microservices that communicate through events; the reporting one has already moved from Java to Rust.</p>
+                            <div class="va-proj-tags"><span>Java 21</span><span>Spring Boot</span><span>Rust</span><span>Kafka</span><span>Angular</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Automation</div>
+                            <h3>Orchestrator</h3>
+                            <p>A cron replacement with a web interface: schedules you change without restarting, retries, a history of every run and alerts when something fails.</p>
+                            <div class="va-proj-tags"><span>Python</span><span>FastAPI</span><span>Docker</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Personal finance</div>
+                            <h3>Finances</h3>
+                            <p>Accounts, cards and loans in a single lightweight container, with the database encrypted on disk and no CDN dependencies.</p>
+                            <div class="va-proj-tags"><span>FastAPI</span><span>HTMX</span><span>SQLCipher</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>macOS desktop</div>
+                            <h3>ToolDesk</h3>
+                            <p>Menu bar app: the Mac's CPU, memory, network and ports at a glance, plus a tab of developer utilities.</p>
+                            <div class="va-proj-tags"><span>Rust</span><span>Tauri</span><span>Leptos</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Radio frequency</div>
+                            <h3>Sonda</h3>
+                            <p>Live dashboard of nearby Wi-Fi networks and Bluetooth devices, based on passive listening: it doesn't decrypt or inject anything.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>Swift</span><span>SQLite</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Productivity</div>
+                            <h3>Lists</h3>
+                            <p>Groceries, to-dos and trips: compares the price of each item by store and lays out a printable sheet that uses the whole page.</p>
+                            <div class="va-proj-tags"><span>FastAPI</span><span>HTMX</span><span>SQLite</span></div>
+                        </article>
+                        <article class="va-private-item">
+                            <div class="va-private-kind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Messaging</div>
+                            <h3>WhatsApp bot</h3>
+                            <p>Command bot that runs on a Raspberry Pi, with no production dependencies and no open ports on the router.</p>
+                            <div class="va-proj-tags"><span>TypeScript</span><span>Twilio</span><span>Raspberry Pi</span></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="va-footer">
+            <div class="va-container" style="display:flex; justify-content:space-between; width:100%; gap:20px; flex-wrap:wrap;">
+                <span>© 2026 Holman Hernandez, Bogotá, Colombia</span>
+                <div class="va-footer-links">
+                    <a href="mailto:hahn92@hotmail.com">Email</a>
+                    <a href="https://github.com/hahn92" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/holman-alexander-hernandez-nieto/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+</div>
+</div>
+
+<script src="../scripts.min.js"></script>
+</body>
+</html>

@@ -2,15 +2,44 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <script>
+      // Idioma: manda lo que se eligió en el menú; si no, el del navegador.
+      (function () {
+        var elegido = null;
+        try { elegido = localStorage.getItem('idioma'); } catch (e) {}
+        document.addEventListener('click', function (e) {
+          var enlace = e.target.closest('.va-lang');
+          if (enlace) try { localStorage.setItem('idioma', enlace.hreflang); } catch (e) {}
+        });
+        // Solo se redirige desde el español: quien abre /en/ ya ha elegido.
+        if (document.documentElement.lang !== 'es') return;
+        if (!elegido) {
+          // Quien ya navega por el sitio se queda donde está, aunque no haya localStorage.
+          if (document.referrer.indexOf(location.origin + '/') === 0) return;
+          // Los buscadores rastrean en inglés y dejarían de indexar esta página.
+          if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+          elegido = 'en';
+          (navigator.languages || [navigator.language]).some(function (l) {
+            var codigo = l.slice(0, 2).toLowerCase();
+            if (codigo === 'es' || codigo === 'en') { elegido = codigo; return true; }
+          });
+        }
+        if (elegido === 'en') location.replace('en/' + location.pathname.split('/').pop() + location.search + location.hash);
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Holman Hernandez · AI Builder e ingeniero de software</title>
     <meta name="description" content="Holman Hernandez, AI Builder en Bogotá: más de 12 años desarrollando software y hoy construyendo productos con agentes de IA. Backend, apps móviles, cloud, juegos para el navegador y proyectos.">
     <meta name="author" content="Holman Hernandez">
     <link rel="canonical" href="https://site.hahndev.com/">
+    <link rel="alternate" hreflang="es" href="https://site.hahndev.com/">
+    <link rel="alternate" hreflang="en" href="https://site.hahndev.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://site.hahndev.com/">
     <meta name="theme-color" content="#030712">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_CO">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:url" content="https://site.hahndev.com/">
     <meta property="og:title" content="Holman Hernandez · AI Builder e ingeniero de software">
     <meta property="og:description" content="AI Builder en Bogotá, con más de 12 años en desarrollo de software. Productos construidos con IA, de la idea a producción.">
@@ -63,11 +92,14 @@
                 <a href="#a-experiencia">Trayectoria</a>
                 <a href="#a-contacto">Contacto</a>
             </div>
-            <div class="va-status">Bogotá, remoto</div>
-            <button type="button" class="va-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="va-nav-links">
-                <svg class="va-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-                <svg class="va-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-            </button>
+            <div class="va-nav-end">
+                <div class="va-status">Bogotá, remoto</div>
+                <a href="en/" class="va-lang" hreflang="en" lang="en">English</a>
+                <button type="button" class="va-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="va-nav-links">
+                    <svg class="va-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    <svg class="va-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
         </div>
     </nav>
 

@@ -182,6 +182,7 @@
 }
 [data-variant="a"] .va-nav-links a {
     padding: 8px 16px;
+    white-space: nowrap;
     color: var(--text-main);
     border-radius: var(--r-control);
     transition: color 0.2s, border-color 0.2s, background-color 0.2s;
@@ -215,6 +216,21 @@
 [data-variant="a"] .va-menu-btn .va-icon-close { display: none; }
 [data-variant="a"] .va-nav.open .va-menu-btn .va-icon-open { display: none; }
 [data-variant="a"] .va-nav.open .va-menu-btn .va-icon-close { display: block; }
+
+[data-variant="a"] .va-nav-end { display: flex; align-items: center; gap: 24px; }
+[data-variant="a"] .va-lang {
+    padding: 8px 12px;
+    font-family: var(--mono);
+    font-size: var(--fs-label);
+    color: var(--text-bright);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--r-control);
+    transition: border-color 0.2s, background-color 0.2s;
+}
+[data-variant="a"] .va-lang:hover {
+    border-color: var(--primary);
+    background: var(--primary-glow);
+}
 
 [data-variant="a"] .va-status {
     display: flex; align-items: center; gap: 8px;
@@ -1005,6 +1021,10 @@
 }
 
 /* ===== Responsive ===== */
+/* Decorativo (Bogotá ya sale en el hero): deja sitio a los enlaces */
+@media (max-width: 1140px) {
+    [data-variant="a"] .va-status { display: none; }
+}
 @media (max-width: 1024px) {
     [data-variant="a"] .va-hero-grid {
         grid-template-columns: 1fr;
@@ -1025,8 +1045,6 @@
     [data-variant="a"] .va-dots { display: none; }
     /* La nota baja bajo el título: se alinea con él */
     [data-variant="a"] .va-section-note { max-width: 480px; text-align: left; }
-    /* Decorativo (Bogotá ya sale en el hero): deja sitio a los enlaces */
-    [data-variant="a"] .va-status { display: none; }
     [data-variant="a"] .va-skills { grid-template-columns: repeat(2, 1fr); }
     [data-variant="a"] .va-method { grid-template-columns: 1fr; }
     [data-variant="a"] .va-timeline {
@@ -1045,9 +1063,10 @@
         left: 6px;
     }
 }
-/* Menú desplegable: por debajo de 860 px los enlaces ya no caben en una línea */
-@media (max-width: 860px) {
+/* Menú desplegable: por debajo de 960 px los enlaces ya no caben en una línea */
+@media (max-width: 960px) {
     [data-variant="a"] .va-menu-btn { display: inline-flex; }
+    [data-variant="a"] .va-nav-end { gap: 12px; }
     [data-variant="a"] .va-nav-links {
         display: none;
         position: absolute;

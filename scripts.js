@@ -170,10 +170,13 @@
   const nav = document.querySelector('.va-nav');
   const menuBtn = document.querySelector('.va-menu-btn');
   if (nav && menuBtn) {
+    const labels = document.documentElement.lang === 'en'
+      ? { open: 'Open menu', close: 'Close menu' }
+      : { open: 'Abrir menú', close: 'Cerrar menú' };
     const setOpen = open => {
       nav.classList.toggle('open', open);
       menuBtn.setAttribute('aria-expanded', String(open));
-      menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      menuBtn.setAttribute('aria-label', open ? labels.close : labels.open);
     };
     menuBtn.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
     nav.querySelectorAll('.va-nav-links a').forEach(a => a.addEventListener('click', () => setOpen(false)));
