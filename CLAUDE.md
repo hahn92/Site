@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Personal portfolio website for a FullStack developer, built with vanilla HTML, CSS, and JavaScript. Deployed on GitHub Pages (see `CNAME`).
+Personal portfolio website for an AI Builder and software engineer (12+ years of experience), built with vanilla HTML, CSS, and JavaScript. Deployed on GitHub Pages (see `CNAME`).
 
 ## Build Commands
 

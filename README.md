@@ -1,6 +1,6 @@
 # site.hahndev.com
 
-Portfolio de Holman Hernandez, ingeniero de software en Bogotá: conocimientos, forma de trabajar, proyectos y trayectoria.
+Portfolio de Holman Hernandez, AI Builder e ingeniero de software en Bogotá: conocimientos, forma de trabajar, proyectos y trayectoria.
 
 Sitio estático en HTML, CSS y JavaScript sin frameworks, publicado con GitHub Pages.
 
